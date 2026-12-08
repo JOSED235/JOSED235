@@ -1,24 +1,20 @@
 ### Hola, soy Jose David
 
-Estudio Ingeniería de Sistemas e Ingeniería Telemática en la Universidad Icesi (Cali, Colombia).
-Construyo software de punta a punta: desde el firmware de un microcontrolador como un ESP32 y la telemetría MQTT
-hasta la API, la base de datos y la aplicación web.
+Desarrollador full stack e IoT en Cali, Colombia. Estudio Ingeniería de Sistemas e Ingeniería Telemática (7.º semestre) en la Universidad Icesi.
 
-**Disponible** para medio tiempo o por horas durante el semestre, y tiempo completo en vacaciones.
-Presencial o remoto.
+🥇 **1.er puesto**, Hackathon Loka × IEEE WIE Icesi 2026 · 🥈 **2.º puesto**, DataBridge Hack de IEEE Computer Society Colombia 2026
+
+Construyo software de punta a punta, de la base de datos a la app en el celular, con pruebas y CI, y monto redes que funcionan en hardware real.
 
 #### Proyectos
-- **Camino Legal**: PWA offline-first para que comunidades rurales redacten un derecho de petición.
-  NestJS + React + PostgreSQL, en producción en [caminolegal.space](https://caminolegal.space) (código privado).
-- **[Proyecto Arquímedes](https://github.com/JOSED235/ProyectoIntegrador1-Tel)**: ESP32 con 3 sensores a 100 Hz,
-  MQTT, FastAPI y React para medir el temblor en manos.
-- **[SGMMS](https://github.com/JOSED235/SIMULADOR-SGMMS)**: simulador de despacho de emergencias con A* sobre
-  un grafo vial dinámico, AVL propio y 52 pruebas JUnit.
-- **[AgroIoT](https://github.com/JOSED235/ProyectoFinalSyC1)**: MQTT → Node-RED → InfluxDB, con un modelo que
-  aprende en línea.
-- **[SITM-MIO](https://github.com/JOSED235/SITM-MIOLNJ)**: monitoreo distribuido del MIO de Cali sobre ZeroC Ice,
-  con la velocidad por ruta calculada en versión secuencial, con hilos y con workers.
+- **Arca** (1.er puesto): alerta temprana de dengue con una app que funciona sin internet y un panel para secretarías de salud. FastAPI, PostgreSQL, React, modelos en ONNX y MapLibre. [En vivo](https://alerta-dengue-app.onrender.com).
+- **Farallo**: SaaS para gimnasios con panel del dueño y app del socio. Next.js, PostgreSQL con Row Level Security y 124 pull requests con CI (código privado).
+- **Letoca**: órdenes de servicio para empresas técnicas, del celular del técnico al informe PDF firmado. Next.js, PostgreSQL y 351 pruebas (código privado).
+- **Réplicas en Cali** (2.º puesto): pipeline en Databricks e índice explicable para decidir qué edificios inspeccionar primero tras el sismo.
+- **[Red 5G Standalone](https://github.com/JOSED235/RED5G-STANDALONE)**: celda 5G propia con Open5GS, srsRAN y una USRP B200; un teléfono real navegó a 43 Mbit/s.
+- **[Hub rural sin Internet](https://github.com/JOSED235/ProyectoRedesRurales)**: MikroTik, Raspberry Pi y Starlink para un puesto de salud que sigue funcionando sin señal.
+- **[CineConecta](https://github.com/JOSED235/ProyectoSID2Backyardigans)**: streaming sobre PostgreSQL y MongoDB, con índices medidos (de 17,7 a 1,4 ms con 120.009 pagos).
 
-Todo, con lo que falló y lo que aprendí: **[josed235.github.io](https://josed235.github.io)**
+Todo, con lo que falló y lo que aprendí: **[josed235.github.io](https://josed235.github.io)** · [LinkedIn](https://www.linkedin.com/in/jose-david-rodriguez-pinilla-b0752526b)
 
-TypeScript · React · NestJS · Python · PostgreSQL · Docker · MQTT · ESP32 · Java
+TypeScript · React · Next.js · Node.js · NestJS · Python · PostgreSQL · Docker · Java · ESP32
